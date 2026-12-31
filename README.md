@@ -1,6 +1,7 @@
-## Hi there 👋
+## Hi there 👋<br/> #!/bin/bash <br/>
+while learning; do build; break; done
 # 💫 About Me:
-dreaming beyond local environments <br/>
+Dreaming beyond local environments <br/>
 building somewhere in the cloud. ☁️
 
 ## 🌐 Socials:
