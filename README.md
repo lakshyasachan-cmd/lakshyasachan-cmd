@@ -1,4 +1,5 @@
-## Hi there 👋<br/> #!/bin/bash <br/>
+## Hi there 👋<br/> 
+#!/bin/bash <br/>
 while learning; do build; break; done
 # 💫 About Me:
 Dreaming beyond local environments <br/>
