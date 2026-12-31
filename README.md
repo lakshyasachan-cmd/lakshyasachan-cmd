@@ -1,7 +1,7 @@
 ## Hi there 👋
 # 💫 About Me:
-🔭 I’m currently working on building scalable backend applications, exploring cloud-native technologies, and developing ClientDock.<br>👯 I’m looking to collaborate on open-source projects, especially around Kubernetes, Kubeflow, Meshery, networking, and cybersecurity.<br>🤝 I’m looking for help with system design, distributed systems, backend scalability, and cloud-native architecture.<br>🌱 I’m currently learning Go, Kubernetes, Linux internals, network security and system design.<br>💬 Ask me about Linux, networking, cybersecurity, Go, backend development, PostgreSQL, and open-source contributions.<br>⚡ Fun fact: I’m a Bioengineering student who enjoys exploring the intersection of software engineering, networking, and security.
-
+dreaming beyond local environments <br/>
+building somewhere in the cloud. ☁️
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lak_shya_0110) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/lakshya-sachan-733b17366) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/LakshyaSac58921)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lakshyacso029@gmail.com) 
